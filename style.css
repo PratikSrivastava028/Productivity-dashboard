@@ -1,0 +1,365 @@
+:root {
+  --pri: #ddf4e7;
+  --sec: #67c090;
+  --ter1: #26667f;
+  --ter2: #124170;
+}
+@font-face {
+  font-family: "bold";
+  src: url(./AeonikTRIAL-Bold.otf);
+}
+@font-face {
+  font-family: "normal";
+  src: url(./AeonikTRIAL-Regular.otf);
+}
+@font-face {
+  font-family: "light";
+  src: url(./AeonikTRIAL-Light.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--pri);
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#main {
+  width: 100%;
+  height: 100%;
+  background-color: var(--pri);
+}
+
+.allElems {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: bold;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.allElems header {
+  height: 300px;
+  width: 96%;
+  background: url("https://plus.unsplash.com/premium_photo-1725943391743-294870a347e2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170");
+  background-size: cover;
+  background-position: center;
+  margin: 10px;
+  margin-bottom: -70px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.header1 h1 {
+  font-size: 80px;
+}
+.header1 h2 {
+  font-size: 30px;
+}
+.header1 h3 {
+  font-size: 45px;
+}
+
+.header2 h2 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+.header2 h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.elem {
+  margin-top: 50px;
+  width: 330px;
+  height: 250px;
+  background-color: var(--sec);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  transition: all ease-in-out 0.2s;
+  cursor: pointer;
+}
+
+.elem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.elem h2 {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+}
+.elem:active {
+  scale: 0.95;
+}
+
+.fullElem {
+  width: 100%;
+  height: 100%;
+  font-family: normal;
+  background-color: var(--pri);
+  display: none;
+  position: absolute;
+  padding: 30px;
+}
+.fullElem h2 {
+  color: var(--ter2);
+  font-size: 50px;
+}
+
+.back {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  background-color: var(--ter2);
+  color: var(--pri);
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-family: bold;
+  border: none;
+  font-size: 20px;
+}
+
+.back:active {
+  scale: 0.97;
+}
+
+.todo-list-fullElem .todo-container {
+  width: 100%;
+  height: 80%;
+  margin-top: 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo-list-fullElem .todo-container .addTask {
+  width: 35%;
+  height: 95%;
+  background-color: var(--ter1);
+  border-radius: 20px;
+}
+.todo-list-fullElem .todo-container .allTask {
+  width: 63%;
+  height: 95%;
+  background-color: var(--ter1);
+  border-radius: 20px;
+  overflow: auto;
+  padding-bottom: 15px;
+}
+.todo-list-fullElem .todo-container .addTask form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+}
+.todo-list-fullElem .todo-container .addTask input {
+  width: 100%;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: var(--ter2);
+  margin-bottom: 20px;
+}
+.todo-list-fullElem .todo-container .addTask textarea {
+  width: 100%;
+  max-height: 300px;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: var(--ter2);
+  margin-bottom: 20px;
+}
+.todo-list-fullElem .todo-container .addTask button {
+  width: 100%;
+  padding: 10px;
+  font-size: 25px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: var(--sec);
+  margin-bottom: 20px;
+  transition: all 0.5s ease-in;
+}
+.todo-list-fullElem .todo-container .addTask button:active {
+  scale: 0.9;
+}
+
+.todo-list-fullElem .todo-container .allTask .task1 {
+  background-color: var(--ter2);
+  margin-top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task1 button {
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: var(--sec);
+  transition: all 0.5s ease-in;
+}
+
+.task1 button:active {
+  scale: 0.9;
+}
+
+.daily-planner-fullElem h2 {
+  font-size: 70px;
+}
+
+.daily-planner-fullElem .day-planner {
+  background-color: var(--sec);
+  overflow: auto;
+  height: 90%;
+  width: 100%;
+  margin-top: 20px;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.daily-planner-fullElem .day-planner .day-planner-time {
+  background-color: var(--pri);
+  height: 50px;
+  width: 49%;
+  padding: 10px;
+  border-radius: 3px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+.daily-planner-fullElem .day-planner .day-planner-time input {
+  width: 85%;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-size: 18px;
+  color: var(--ter2);
+}
+.daily-planner-fullElem .day-planner .day-planner-time p {
+  color: var(--ter2);
+  font-weight: 500;
+}
+
+.Motivational-container .quote-box {
+  width: 500px;
+  height: 400px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--ter1);
+  border-radius: 15px;
+  z-index: 1;
+}
+
+.Motivational-container .quote-box ::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--ter2);
+  filter: blur(100px);
+  z-index: -1;
+}
+
+.Motivational-container .quote-box .motivational-1 {
+  background-color: var(--pri);
+  width: 90%;
+  height: 65px;
+  margin: 25px;
+  border-radius: 10px;
+}
+.Motivational-container .quote-box .motivational-1 h2 {
+  padding-top: 10px;
+  font-size: 35px;
+  text-align: center;
+  color: var(--ter2);
+  font-family: bold;
+}
+.Motivational-container .quote-box .motivational-2 p {
+  padding: 5px 35px;
+  font-size: 25px;
+}
+.motivational-3 {
+  position: absolute;
+  bottom: 30px;
+  right: 50px;
+  font-family: bold;
+}
+.motivational-3 h5 {
+  font-size: 20px;
+}
+
+.pomodoro-timer-fullElem h2 {
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.pomodoro-container .pomodoro-1 h1 {
+  position: absolute;
+  width: 550px;
+  height: 400px;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--ter2);
+  font-size: 150px;
+}
+.pomodoro-container .pomodoro-2 {
+  position: absolute;
+  top: 55%;
+  left: 29%;
+  padding: 12px 35px;
+  border: none;
+  font-size: 25px;
+  border-radius: 25px;
+}
+.pomodoro-container .pomodoro-2 button {
+  padding: 15px 25px;
+  margin: 8px;
+  background-color: var(--ter2);
+  font-size: 30px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 2px 2px 2px black;
+  cursor: pointer;
+}
+
+.pomodoro-container .pomodoro-2 button:active {
+  box-shadow: 0px 0px 2px rgb(125, 119, 119);
+}
